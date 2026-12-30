@@ -1,0 +1,5 @@
+from a saved state before the loader; reads that go wrong are chosen by the test
+ok    seed 0: 0 reads set to go wrong, 17366 device reads, 0 damaged ones noticed, second part as in the file, all there 32.8 s after the loader began, 736344 bytes
+ok    seed 1: 1001 reads set to go wrong, 18315 device reads, 929 damaged ones noticed, second part as in the file, all there 35.3 s after the loader began, 736344 bytes
+ok    seed 2: 1764 reads set to go wrong, 18725 device reads, 1298 damaged ones noticed, second part as in the file, all there 36.3 s after the loader began, 736344 bytes
+ok    seed 3: 4876 reads set to go wrong, 20458 device reads, 2876 damaged ones noticed, second part as in the file, all there 40.7 s after the loader began, 736344 bytes

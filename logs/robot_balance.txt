@@ -1,0 +1,78 @@
+Robot plays before and after the balance changes of 2026-12-28, one play each, the same start (seed 0).
+Before: input file e57a129a..., with counters added for the test. After: 08e53b1b... for normal, 131ed3c7... for easy, hard and the episodes.
+These two differ only in where the marker points after a direct hit by a boss's Bob-omb: all 36 levels on normal were played on both and are equal frame by frame.
+Starts from a saved state before the loader, the level is chosen by writing to memory, then controller input only. Four lives, 300 s for a level.
+The robot aims perfectly, knows the map and never dodges. Where it dies is a hint, not proof. No person has played this.
+
+== normal, all levels
+E1M1  before: finished    0 deaths   46 s   after: finished    0 deaths   46 s
+E1M2  before: finished    0 deaths   68 s   after: finished    0 deaths   63 s
+E1M3  before: finished    0 deaths  133 s   after: finished    0 deaths  105 s
+E1M4  before: finished    0 deaths  109 s   after: finished    0 deaths   81 s
+E1M5  before: finished    0 deaths  240 s   after: finished    0 deaths  190 s
+E1M6  before: finished    0 deaths  230 s   after: finished    0 deaths  237 s
+E1M7  before: finished    0 deaths  200 s   after: finished    0 deaths  236 s
+E1M8  before: died        5 deaths  100 s   after: finished    0 deaths   68 s
+E1M9  before: died        5 deaths  256 s   after: finished    0 deaths  200 s
+E2M1  before: finished    0 deaths   97 s   after: finished    0 deaths   96 s
+E2M2  before: out of time 2 deaths  300 s   after: finished    0 deaths  120 s
+E2M3  before: finished    2 deaths  201 s   after: finished    0 deaths  119 s
+E2M4  before: finished    0 deaths  154 s   after: finished    0 deaths  125 s
+E2M5  before: out of time 4 deaths  300 s   after: finished    0 deaths  111 s
+E2M6  before: died        5 deaths  266 s   after: finished    0 deaths  207 s
+E2M7  before: out of time 1 deaths  300 s   after: out of time 0 deaths  300 s
+E2M8  before: finished    0 deaths   64 s   after: finished    0 deaths   38 s
+E2M9  before: died        5 deaths   49 s   after: finished    0 deaths   85 s
+E3M1  before: finished    0 deaths   64 s   after: finished    0 deaths   56 s
+E3M2  before: finished    0 deaths  136 s   after: finished    0 deaths   88 s
+E3M3  before: finished    0 deaths  141 s   after: finished    0 deaths   86 s
+E3M4  before: out of time 4 deaths  300 s   after: finished    0 deaths  170 s
+E3M5  before: finished    0 deaths   97 s   after: finished    0 deaths  109 s
+E3M6  before: finished    0 deaths  219 s   after: finished    0 deaths  158 s
+E3M7  before: out of time 1 deaths  300 s   after: out of time 0 deaths  300 s
+E3M8  before: died        5 deaths  120 s   after: died        5 deaths  131 s
+E3M9  before: out of time 1 deaths  300 s   after: out of time 2 deaths  300 s
+E4M1  before: finished    0 deaths  140 s   after: finished    0 deaths  120 s
+E4M2  before: finished    2 deaths  207 s   after: finished    1 deaths  219 s
+E4M3  before: died        5 deaths   91 s   after: died        5 deaths  251 s
+E4M4  before: finished    0 deaths  124 s   after: finished    0 deaths  115 s
+E4M5  before: finished    0 deaths  187 s   after: finished    0 deaths  138 s
+E4M6  before: out of time 4 deaths  300 s   after: out of time 4 deaths  300 s
+E4M7  before: out of time 4 deaths  300 s   after: died        5 deaths  293 s
+E4M8  before: out of time 2 deaths  300 s   after: finished    0 deaths  236 s
+E4M9  before: died        5 deaths  236 s   after: out of time 2 deaths  300 s
+
+== easy, 8 levels
+E1M8  before: finished    0 deaths  103 s   after: finished    0 deaths   54 s
+E2M9  before: died        5 deaths  102 s   after: finished    0 deaths  100 s
+E3M8  before: died        5 deaths  186 s   after: died        5 deaths  183 s
+E4M2  before: finished    0 deaths  184 s   after: finished    0 deaths   97 s
+E4M3  before: finished    0 deaths  205 s   after: finished    0 deaths  186 s
+E4M6  before: finished    0 deaths  166 s   after: finished    0 deaths  177 s
+E4M8  before: finished    0 deaths  177 s   after: finished    0 deaths  162 s
+E4M9  before: out of time 0 deaths  300 s   after: out of time 0 deaths  300 s
+
+== hard, 12 levels
+E1M8  before: died        5 deaths   95 s   after: finished    2 deaths  227 s
+E1M9  before: died        5 deaths  199 s   after: finished    0 deaths  171 s
+E2M5  before: died        5 deaths  268 s   after: out of time 4 deaths  300 s
+E2M6  before: died        5 deaths  265 s   after: finished    0 deaths  261 s
+E2M9  before: died        5 deaths   64 s   after: died        5 deaths  229 s
+E3M4  before: died        5 deaths  124 s   after: died        5 deaths  275 s
+E3M7  before: died        5 deaths  239 s   after: out of time 1 deaths  300 s
+E3M8  before: died        5 deaths  123 s   after: died        5 deaths  135 s
+E4M3  before: died        5 deaths   59 s   after: died        5 deaths  145 s
+E4M6  before: died        5 deaths  197 s   after: out of time 3 deaths  300 s
+E4M8  before: died        5 deaths  118 s   after: out of time 1 deaths  300 s
+E4M9  before: died        5 deaths   53 s   after: out of time 3 deaths  300 s
+
+== normal, episodes in order, with what was brought along
+episode 1  before: finished in E1M8, 0 deaths   after: finished in E1M8, 0 deaths
+episode 2  before: out of time in E2M2, 3 deaths   after: out of time in E2M7, 1 deaths
+episode 3  before: out of time in E3M6, 1 deaths   after: out of time in E3M7, 0 deaths
+episode 4  before: out of time in E4M2, 2 deaths   after: out of time in E4M2, 2 deaths
+
+== E3M8 and the robot's choice of weapon
+The robot takes the gatling whenever it has one, and the kit gives it one. Against Bowser the gatling does 104 to 109 damage a second and the fire cannon that lies in this level 186 to 196.
+With the gatling first it lost all lives in 4 of 9 plays on easy (before: 1 of 9) and in its one play on normal (before: 3 of 3).
+With the fire cannon first, on the final build: 3 of 3 on easy and 3 of 3 on normal, no life lost.

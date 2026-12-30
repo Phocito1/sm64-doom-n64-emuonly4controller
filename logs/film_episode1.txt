@@ -1,0 +1,7 @@
+input file e57a129a6609cbb0c84d56238bfaf68bbbbcaf36, recording 58e8dc5ed7cbcc7085b14acc8f3dddd1ac1d8e34, 61577 reads of start and loading, 31077 reads of play
+our loader begins: video frame 7883, 131.77 s after power-on
+loaded: video frame 14307, 239.14 s
+our game runs: video frame 14410, 240.87 s, read 61579
+frames 71105 seconds 1187.542 rate 59.8758
+the play ends EXACTLY AS RECORDED: {'state': 2, 'number': 7, 'time': 2491, 'exit': 1, 'foesDone': 27, 'itemsDone': 4, 'secretsDone': 1, 'x': 571.186, 'y': 10109.529, 'health': 12, 'coins': 105}
+end: video frame 77208, 92865 reads, 71105 frames in the film, encoder 0, 2065 s of work

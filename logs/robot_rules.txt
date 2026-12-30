@@ -1,0 +1,124 @@
+Robot plays before and after the changes of the rules of 2026-12-28 (weapons that come back, kit, slime, passwords, secrets, foes far away).
+Starts from a saved state before the loader, the level is chosen by writing to memory, then controller input only. Four lives, 300 s for a level.
+The robot aims perfectly, knows the map and never dodges. Where it dies is a hint, not proof. No person has played this.
+The robot itself also changed a little: it keeps away from the two hot pits in E1M3, which have a number of their own now, and goes on after the end of an episode.
+
+== The same random numbers on both builds
+Before: input file 08e53b1b..., after: 921a289e..., which is the final one without its last fixes (the stand-in of a weapon, bombs that want a press of their own, the kit, two faces of switches).
+The random number of the game is written to memory when the level begins, so these plays differ really. All 36 levels twice, and four more each for the five levels that had looked worse.
+E1M1  2 pairs   before: finished 2, lives lost  0   after: finished 2, lives lost  0
+E1M2  2 pairs   before: finished 2, lives lost  0   after: finished 2, lives lost  0
+E1M3  2 pairs   before: finished 2, lives lost  0   after: finished 2, lives lost  0
+E1M4  2 pairs   before: finished 2, lives lost  0   after: finished 2, lives lost  0
+E1M5  2 pairs   before: finished 2, lives lost  0   after: finished 2, lives lost  0
+E1M6  2 pairs   before: finished 1, lives lost  1   after: finished 1, lives lost  1
+E1M7  2 pairs   before: finished 2, lives lost  0   after: finished 2, lives lost  0
+E1M8  2 pairs   before: finished 2, lives lost  0   after: finished 2, lives lost  0
+E1M9  6 pairs   before: finished 6, lives lost  0   after: finished 6, lives lost  0
+E2M1  2 pairs   before: finished 2, lives lost  0   after: finished 2, lives lost  0
+E2M2  6 pairs   before: finished 6, lives lost  1   after: finished 6, lives lost  4
+E2M3  2 pairs   before: finished 2, lives lost  0   after: finished 2, lives lost  0
+E2M4  2 pairs   before: finished 2, lives lost  0   after: finished 2, lives lost  0
+E2M5  2 pairs   before: finished 2, lives lost  0   after: finished 2, lives lost  0
+E2M6  2 pairs   before: finished 2, lives lost  0   after: finished 2, lives lost  0
+E2M7  2 pairs   before: finished 0, lives lost  0   after: finished 0, lives lost  0
+E2M8  2 pairs   before: finished 2, lives lost  0   after: finished 2, lives lost  0
+E2M9  2 pairs   before: finished 2, lives lost  3   after: finished 2, lives lost  0
+E3M1  2 pairs   before: finished 2, lives lost  0   after: finished 2, lives lost  0
+E3M2  2 pairs   before: finished 2, lives lost  0   after: finished 2, lives lost  0
+E3M3  2 pairs   before: finished 2, lives lost  0   after: finished 2, lives lost  0
+E3M4  2 pairs   before: finished 2, lives lost  1   after: finished 2, lives lost  0
+E3M5  2 pairs   before: finished 2, lives lost  0   after: finished 2, lives lost  0
+E3M6  6 pairs   before: finished 3, lives lost  3   after: finished 6, lives lost  1
+E3M7  2 pairs   before: finished 2, lives lost  0   after: finished 0, lives lost  0
+E3M8  2 pairs   before: finished 0, lives lost 10   after: finished 0, lives lost 10
+E3M9  2 pairs   before: finished 0, lives lost  2   after: finished 0, lives lost  2
+E4M1  6 pairs   before: finished 6, lives lost  1   after: finished 6, lives lost  1
+E4M2  2 pairs   before: finished 1, lives lost  2   after: finished 2, lives lost  0
+E4M3  2 pairs   before: finished 0, lives lost  6   after: finished 0, lives lost  5
+E4M4  2 pairs   before: finished 2, lives lost  0   after: finished 2, lives lost  0
+E4M5  2 pairs   before: finished 2, lives lost  0   after: finished 2, lives lost  0
+E4M6  2 pairs   before: finished 0, lives lost  6   after: finished 0, lives lost  6
+E4M7  2 pairs   before: finished 0, lives lost  7   after: finished 0, lives lost  7
+E4M8  6 pairs   before: finished 0, lives lost  6   after: finished 0, lives lost  7
+E4M9  2 pairs   before: finished 1, lives lost  1   after: finished 0, lives lost  0
+all 36 levels, seeds 11 and 12: 72 pairs, finished 54 -> 53, lives lost 42 -> 36, difference -6, 95 % of resamples between -16 and 4
+five levels, seeds 13 to 16: 20 pairs, finished 14 -> 16, lives lost 8 -> 8, difference 0, 95 % of resamples between -4 and 4
+
+== E2M2, 16 more times on each build
+The six pairs above looked worse there (1 and 4 lives lost). Before: 08e53b1b..., after: the final build 973442e5..., new random numbers (seeds 21 to 36).
+before: finished 11 of 16, lives lost 19   after: finished 12 of 16, lives lost 15
+On both builds nearly all of them are lost in and around the corridor with the crushers.
+
+== One play each, the final build
+Before: 08e53b1b... (easy, hard and episodes: 131ed3c7..., see robot_balance.txt). After: 973442e5... No random number written, so a single play says little.
+== normal, all levels
+E1M1  before: finished    0 deaths   46 s   after: finished    0 deaths   32 s
+E1M2  before: finished    0 deaths   63 s   after: finished    0 deaths   50 s
+E1M3  before: finished    0 deaths  105 s   after: finished    0 deaths  114 s
+E1M4  before: finished    0 deaths   81 s   after: finished    0 deaths   83 s
+E1M5  before: finished    0 deaths  190 s   after: finished    0 deaths  179 s
+E1M6  before: finished    0 deaths  237 s   after: finished    0 deaths  196 s
+E1M7  before: finished    0 deaths  236 s   after: finished    0 deaths  196 s
+E1M8  before: finished    0 deaths   68 s   after: finished    0 deaths   73 s
+E1M9  before: finished    0 deaths  200 s   after: finished    1 deaths  227 s
+E2M1  before: finished    0 deaths   96 s   after: finished    0 deaths   96 s
+E2M2  before: finished    0 deaths  120 s   after: finished    1 deaths  218 s
+E2M3  before: finished    0 deaths  119 s   after: finished    0 deaths  117 s
+E2M4  before: finished    0 deaths  125 s   after: finished    0 deaths  122 s
+E2M5  before: finished    0 deaths  111 s   after: finished    0 deaths  114 s
+E2M6  before: finished    0 deaths  207 s   after: finished    0 deaths  192 s
+E2M7  before: out of time 0 deaths  300 s   after: out of time 0 deaths  300 s
+E2M8  before: finished    0 deaths   38 s   after: finished    0 deaths   39 s
+E2M9  before: finished    0 deaths   85 s   after: finished    0 deaths   87 s
+E3M1  before: finished    0 deaths   56 s   after: finished    0 deaths   62 s
+E3M2  before: finished    0 deaths   88 s   after: finished    0 deaths  104 s
+E3M3  before: finished    0 deaths   86 s   after: finished    0 deaths   90 s
+E3M4  before: finished    0 deaths  170 s   after: finished    0 deaths  175 s
+E3M5  before: finished    0 deaths  109 s   after: finished    0 deaths  106 s
+E3M6  before: finished    0 deaths  158 s   after: finished    0 deaths  215 s
+E3M7  before: out of time 0 deaths  300 s   after: out of time 0 deaths  300 s
+E3M8  before: died        5 deaths  131 s   after: died        5 deaths  133 s
+E3M9  before: out of time 2 deaths  300 s   after: out of time 1 deaths  300 s
+E4M1  before: finished    0 deaths  120 s   after: finished    1 deaths  203 s
+E4M2  before: finished    1 deaths  219 s   after: finished    1 deaths  284 s
+E4M3  before: died        5 deaths  251 s   after: out of time 3 deaths  300 s
+E4M4  before: finished    0 deaths  115 s   after: finished    0 deaths   96 s
+E4M5  before: finished    0 deaths  138 s   after: finished    0 deaths  180 s
+E4M6  before: out of time 4 deaths  300 s   after: out of time 1 deaths  300 s
+E4M7  before: died        5 deaths  293 s   after: finished    0 deaths  186 s
+E4M8  before: finished    0 deaths  236 s   after: out of time 2 deaths  300 s
+E4M9  before: out of time 2 deaths  300 s   after: out of time 0 deaths  300 s
+finished: 28 of 36 before, 28 after
+
+== easy, 8 levels
+E1M8  before: finished    0 deaths   54 s   after: finished    0 deaths   54 s
+E2M9  before: finished    0 deaths  100 s   after: finished    0 deaths   91 s
+E3M8  before: died        5 deaths  183 s   after: finished    0 deaths   46 s
+E4M2  before: finished    0 deaths   97 s   after: finished    0 deaths   91 s
+E4M3  before: finished    0 deaths  186 s   after: finished    0 deaths  183 s
+E4M6  before: finished    0 deaths  177 s   after: out of time 1 deaths  300 s
+E4M8  before: finished    0 deaths  162 s   after: finished    0 deaths  151 s
+E4M9  before: out of time 0 deaths  300 s   after: out of time 0 deaths  300 s
+finished: 6 of 8 before, 6 after
+
+== hard, 12 levels
+E1M8  before: finished    2 deaths  227 s   after: finished    1 deaths  153 s
+E1M9  before: finished    0 deaths  171 s   after: out of time 1 deaths  300 s
+E2M5  before: out of time 4 deaths  300 s   after: out of time 1 deaths  300 s
+E2M6  before: finished    0 deaths  261 s   after: finished    0 deaths  273 s
+E2M9  before: died        5 deaths  229 s   after: died        5 deaths  135 s
+E3M4  before: died        5 deaths  275 s   after: out of time 3 deaths  300 s
+E3M7  before: out of time 1 deaths  300 s   after: out of time 1 deaths  300 s
+E3M8  before: died        5 deaths  135 s   after: died        5 deaths  128 s
+E4M3  before: died        5 deaths  145 s   after: died        5 deaths  123 s
+E4M6  before: out of time 3 deaths  300 s   after: out of time 4 deaths  300 s
+E4M8  before: out of time 1 deaths  300 s   after: out of time 2 deaths  300 s
+E4M9  before: out of time 3 deaths  300 s   after: out of time 4 deaths  300 s
+finished: 3 of 12 before, 2 after
+
+== normal, episodes in order, with what was brought along
+episode 1  before: finished in E1M8, 0 deaths   after: finished in E1M8, 0 deaths
+episode 2  before: out of time in E2M7, 1 deaths   after: out of time in E2M7, 2 deaths
+episode 3  before: out of time in E3M7, 0 deaths   after: died in E3M8, 5 deaths
+episode 4  before: out of time in E4M2, 2 deaths   after: out of time in E4M3, 3 deaths

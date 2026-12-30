@@ -1,0 +1,146 @@
+Freedoom 0.13.0, freedoom1.wad, one input file for each episode (tools/build.py --episode N --pads). Nothing is written to memory:
+  input file 1c525d5c83586f213d67910030918c9998c79365 3543 controller reads
+  our game runs at video frame 7445 (124.44 s after power-on), damaged reads 0, 416 s of work
+  all worlds are there at video frame 8366 (139.84 s), game frame 437, damaged reads 0
+  437 game frames later still running, video frame 8366, world E1M1, state 1
+  input file 550080668440a389b352f06038f0b93c05197c16 11587 controller reads
+  our game runs at video frame 8011 (133.90 s after power-on), damaged reads 0, 462 s of work
+  all worlds are there at video frame 12157 (203.21 s), game frame 2050, damaged reads 0
+  2050 game frames later still running, video frame 12157, world E1M1, state 1
+  input file 8dfdd735664d0ed0be057d1fb40311d9f86a2384 3543 controller reads
+  our game runs at video frame 7492 (125.23 s after power-on), damaged reads 0, 417 s of work
+  all worlds are there at video frame 8597 (143.70 s), game frame 532, damaged reads 0
+  532 game frames later still running, video frame 8597, world E2M1, state 1
+  input file 648a144e03202cd88526100fcea30782a560bf16 12830 controller reads
+  our game runs at video frame 8146 (136.16 s after power-on), damaged reads 0, 458 s of work
+  all worlds are there at video frame 13070 (218.47 s), game frame 2442, damaged reads 0
+  2442 game frames later still running, video frame 13070, world E2M1, state 1
+  input file 4eb567fbfd7cf9d72dc65d3699a7010867dc661e 3543 controller reads
+  our game runs at video frame 7419 (124.01 s after power-on), damaged reads 0, 414 s of work
+  all worlds are there at video frame 8447 (141.19 s), game frame 500, damaged reads 0
+  500 game frames later still running, video frame 8447, world E3M1, state 1
+  input file c8bdb6344fed4b48e04f9c6b4f535e9e48398b1d 11062 controller reads
+  our game runs at video frame 7948 (132.85 s after power-on), damaged reads 0, 456 s of work
+  all worlds are there at video frame 12528 (209.41 s), game frame 2276, damaged reads 0
+  2276 game frames later still running, video frame 12528, world E3M1, state 1
+  input file e45cb3c267a082453c8b1307faccd5287076f344 3543 controller reads
+  our game runs at video frame 7496 (125.30 s after power-on), damaged reads 0, 419 s of work
+  all worlds are there at video frame 8730 (145.92 s), game frame 594, damaged reads 0
+  594 game frames later still running, video frame 8730, world E4M1, state 1
+  input file 7e39ff24ac7d4895f6c1b52c840cfd7b4867c686 12783 controller reads
+  our game runs at video frame 8146 (136.16 s after power-on), damaged reads 0, 465 s of work
+  all worlds are there at video frame 13632 (227.86 s), game frame 2721, damaged reads 0
+  2721 game frames later still running, video frame 13632, world E4M1, state 1
+
+The speed, from a saved state before the loader, writes to memory:
+E1M1 foes asleep at first: worst place 2.17 video frames per game frame ('STUMP', 3384, 780) most items, polygon groups, vertices, commands [295, 199, 1503, 1225] ms: play, world, objects, drawing [2.502, 8.581, 6.818, 14.501]
+E1M1 nearest 45 awake: worst place 2.25 video frames per game frame ('STUMP', 3384, 780) most items, polygon groups, vertices, commands [295, 199, 1517, 1223] ms: play, world, objects, drawing [7.828, 13.383, 3.62, 12.108]
+E1M2 foes asleep at first: worst place 2.08 video frames per game frame ('COINS4', 948, 2988) most items, polygon groups, vertices, commands [222, 121, 1099, 918] ms: play, world, objects, drawing [4.281, 5.001, 6.405, 13.628]
+E1M2 nearest 60 awake: worst place 2.46 video frames per game frame ('TROOPER', -2412, -396) most items, polygon groups, vertices, commands [235, 136, 1165, 969] ms: play, world, objects, drawing [12.082, 12.154, 3.156, 12.27]
+E1M3 foes asleep at first: worst place 2.00 video frames per game frame ('START', 162, -4524) most items, polygon groups, vertices, commands [128, 56, 644, 624] ms: play, world, objects, drawing [2.877, 4.391, 3.84, 11.804]
+E1M3 nearest 60 awake: worst place 2.33 video frames per game frame ('HEART', -162, -588) most items, polygon groups, vertices, commands [146, 60, 701, 624] ms: play, world, objects, drawing [17.23, 4.394, 3.566, 12.086]
+E1M4 foes asleep at first: worst place 2.29 video frames per game frame ('HEART_BIT', -3840, -2328) most items, polygon groups, vertices, commands [243, 210, 1223, 988] ms: play, world, objects, drawing [4.1, 14.088, 3.714, 22.118]
+E1M4 nearest 60 awake: worst place 2.58 video frames per game frame ('BARREL', -4800, -1464) most items, polygon groups, vertices, commands [236, 209, 1172, 950] ms: play, world, objects, drawing [7.632, 11.459, 4.554, 22.752]
+E1M5 foes asleep at first: worst place 2.33 video frames per game frame ('COINS4', -1524, 1416) most items, polygon groups, vertices, commands [128, 61, 620, 607] ms: play, world, objects, drawing [3.144, 4.268, 3.126, 21.758]
+E1M5 nearest 60 awake: worst place 2.75 video frames per game frame ('COINS4', -1524, 1416) most items, polygon groups, vertices, commands [167, 79, 857, 822] ms: play, world, objects, drawing [12.151, 9.895, 4.867, 23.102]
+E1M6 foes asleep at first: worst place 2.54 video frames per game frame ('GUNNER', -2988, 2040) most items, polygon groups, vertices, commands [281, 238, 1362, 1109] ms: play, world, objects, drawing [5.917, 13.59, 4.969, 21.397]
+E1M6 nearest 60 awake: worst place 3.42 video frames per game frame ('GUNNER', -2988, 2040) most items, polygon groups, vertices, commands [273, 238, 1317, 1078] ms: play, world, objects, drawing [18.366, 15.824, 4.624, 16.653]
+E1M7 foes asleep at first: worst place 2.25 video frames per game frame ('GUNNER', -6312, 4152) most items, polygon groups, vertices, commands [251, 121, 1261, 1079] ms: play, world, objects, drawing [7.528, 11.406, 5.371, 13.729]
+E1M7 nearest 60 awake: worst place 3.12 video frames per game frame ('IMP', -1008, 720) most items, polygon groups, vertices, commands [264, 123, 1320, 1122] ms: play, world, objects, drawing [20.963, 11.578, 5.03, 16.36]
+E1M8 foes asleep at first: worst place 2.00 video frames per game frame ('LAMP', 4080, 4416) most items, polygon groups, vertices, commands [249, 123, 1334, 1124] ms: play, world, objects, drawing [0.711, 9.53, 0.747, 2.433]
+E1M8 nearest 4 awake: worst place 2.00 video frames per game frame ('LAMP', 4080, 4416) most items, polygon groups, vertices, commands [248, 118, 1331, 1122] ms: play, world, objects, drawing [0.877, 9.514, 0.747, 2.388]
+E1M9 foes asleep at first: worst place 2.21 video frames per game frame ('ARMOR_BIT', -3204, 4068) most items, polygon groups, vertices, commands [212, 109, 1023, 862] ms: play, world, objects, drawing [3.733, 11.168, 3.389, 18.362]
+E1M9 nearest 60 awake: worst place 2.58 video frames per game frame ('LAMP', -468, 372) most items, polygon groups, vertices, commands [211, 106, 1020, 861] ms: play, world, objects, drawing [18.233, 7.508, 6.775, 15.235]
+E2M1 foes asleep at first: worst place 2.25 video frames per game frame ('HEART_BIT', 792, -7296) most items, polygon groups, vertices, commands [428, 248, 2372, 1829] ms: play, world, objects, drawing [2.409, 18.497, 4.145, 13.23]
+E2M1 nearest 60 awake: worst place 2.75 video frames per game frame ('HEART_BIT', 1512, 6480) most items, polygon groups, vertices, commands [421, 239, 2336, 1769] ms: play, world, objects, drawing [8.224, 17.978, 6.847, 12.176]
+E2M2 foes asleep at first: worst place 2.00 video frames per game frame ('COINS10', -1062, -1296) most items, polygon groups, vertices, commands [164, 138, 814, 756] ms: play, world, objects, drawing [1.664, 5.353, 1.599, 8.999]
+E2M2 nearest 36 awake: worst place 2.00 video frames per game frame ('COINS10', -1062, -1296) most items, polygon groups, vertices, commands [161, 135, 836, 767] ms: play, world, objects, drawing [4.105, 6.688, 4.679, 8.298]
+E2M3 foes asleep at first: worst place 2.00 video frames per game frame ('PILLAR', -2244, -2520) most items, polygon groups, vertices, commands [191, 97, 960, 852] ms: play, world, objects, drawing [2.354, 6.893, 2.019, 10.348]
+E2M3 nearest 60 awake: worst place 2.25 video frames per game frame ('HEART_SMALL', -300, -2880) most items, polygon groups, vertices, commands [197, 113, 960, 848] ms: play, world, objects, drawing [7.13, 10.941, 2.866, 11.191]
+E2M4 foes asleep at first: worst place 2.12 video frames per game frame ('HEART_BIT', -3636, 516) most items, polygon groups, vertices, commands [228, 122, 1158, 976] ms: play, world, objects, drawing [4.846, 7.177, 6.03, 11.281]
+E2M4 nearest 60 awake: worst place 2.67 video frames per game frame ('FLAT_GOOMBA', 1548, 132) most items, polygon groups, vertices, commands [214, 122, 1078, 910] ms: play, world, objects, drawing [16.266, 8.676, 6.69, 12.772]
+E2M5 foes asleep at first: worst place 2.46 video frames per game frame ('IMP', 2520, 4056) most items, polygon groups, vertices, commands [226, 111, 1096, 908] ms: play, world, objects, drawing [5.813, 10.596, 4.014, 17.478]
+E2M5 nearest 60 awake: worst place 3.00 video frames per game frame ('IMP', 2520, 4056) most items, polygon groups, vertices, commands [220, 109, 1069, 889] ms: play, world, objects, drawing [17.901, 7.449, 6.506, 16.98]
+E2M6 foes asleep at first: worst place 2.25 video frames per game frame ('ARMOR_BIT', -4872, -1176) most items, polygon groups, vertices, commands [198, 118, 1004, 889] ms: play, world, objects, drawing [3.803, 11.956, 3.882, 20.14]
+E2M6 nearest 60 awake: worst place 2.88 video frames per game frame ('GUNNER', -5640, 264) most items, polygon groups, vertices, commands [200, 118, 1010, 892] ms: play, world, objects, drawing [9.233, 11.266, 4.408, 17.664]
+E2M7 foes asleep at first: worst place 2.25 video frames per game frame ('LAMP', 2352, -3312) most items, polygon groups, vertices, commands [318, 143, 1436, 1025] ms: play, world, objects, drawing [5.401, 12.934, 4.84, 16.653]
+E2M7 nearest 60 awake: worst place 2.79 video frames per game frame ('ARMOR_BIT', -8544, -4896) most items, polygon groups, vertices, commands [302, 140, 1364, 1008] ms: play, world, objects, drawing [11.835, 12.782, 7.749, 20.437]
+E2M8 foes asleep at first: worst place 2.00 video frames per game frame ('HEART', -648, -552) most items, polygon groups, vertices, commands [120, 43, 562, 556] ms: play, world, objects, drawing [0.507, 4.006, 0.976, 4.823]
+E2M8 nearest 2 awake: worst place 2.00 video frames per game frame ('HEART', -648, -552) most items, polygon groups, vertices, commands [112, 37, 529, 536] ms: play, world, objects, drawing [0.559, 3.598, 0.923, 5.034]
+E2M9 foes asleep at first: worst place 2.21 video frames per game frame ('ARMOR_BIT', 5196, -2652) most items, polygon groups, vertices, commands [243, 131, 1199, 1030] ms: play, world, objects, drawing [4.139, 12.316, 4.673, 10.96]
+E2M9 nearest 60 awake: worst place 2.42 video frames per game frame ('COIN', 1560, -4152) most items, polygon groups, vertices, commands [259, 131, 1318, 1138] ms: play, world, objects, drawing [15.865, 8.877, 7.259, 8.71]
+E3M1 foes asleep at first: worst place 2.08 video frames per game frame ('CHARGER', -744, -2424) most items, polygon groups, vertices, commands [166, 173, 822, 661] ms: play, world, objects, drawing [1.674, 7.921, 7.056, 10.592]
+E3M1 nearest 28 awake: worst place 2.21 video frames per game frame ('FLAT_AMP', -2568, -3480) most items, polygon groups, vertices, commands [166, 173, 815, 653] ms: play, world, objects, drawing [5.794, 10.88, 2.763, 15.675]
+E3M2 foes asleep at first: worst place 2.00 video frames per game frame ('START', -3228, -1776) most items, polygon groups, vertices, commands [169, 80, 790, 608] ms: play, world, objects, drawing [2.163, 3.286, 2.59, 10.836]
+E3M2 nearest 60 awake: worst place 2.00 video frames per game frame ('START', -3228, -1776) most items, polygon groups, vertices, commands [160, 82, 745, 573] ms: play, world, objects, drawing [7.343, 4.353, 6.639, 6.411]
+E3M3 foes asleep at first: worst place 2.08 video frames per game frame ('SIGN', -6624, -3636) most items, polygon groups, vertices, commands [245, 172, 1163, 919] ms: play, world, objects, drawing [3.861, 13.319, 4.651, 10.444]
+E3M3 nearest 60 awake: worst place 2.46 video frames per game frame ('COINS5', 12024, -2244) most items, polygon groups, vertices, commands [292, 175, 1374, 1058] ms: play, world, objects, drawing [8.937, 13.969, 9.065, 5.448]
+E3M4 foes asleep at first: worst place 2.21 video frames per game frame ('CHARGER', -13512, 816) most items, polygon groups, vertices, commands [275, 100, 1287, 977] ms: play, world, objects, drawing [4.041, 7.568, 9.303, 16.047]
+E3M4 nearest 60 awake: worst place 3.17 video frames per game frame ('COINS4', -16128, -720) most items, polygon groups, vertices, commands [243, 103, 1176, 903] ms: play, world, objects, drawing [17.852, 7.071, 8.422, 19.655]
+E3M5 foes asleep at first: worst place 2.00 video frames per game frame ('START', -1464, -5304) most items, polygon groups, vertices, commands [130, 79, 691, 639] ms: play, world, objects, drawing [4.163, 4.335, 8.061, 8.7]
+E3M5 nearest 60 awake: worst place 2.92 video frames per game frame ('IMP', 456, 4056) most items, polygon groups, vertices, commands [146, 90, 757, 666] ms: play, world, objects, drawing [16.186, 3.577, 3.635, 15.474]
+E3M6 foes asleep at first: worst place 2.00 video frames per game frame ('START', 3084, -5244) most items, polygon groups, vertices, commands [123, 95, 653, 561] ms: play, world, objects, drawing [2.26, 5.361, 2.31, 10.074]
+E3M6 nearest 60 awake: worst place 2.04 video frames per game frame ('COINS20', 4980, -2448) most items, polygon groups, vertices, commands [124, 94, 659, 566] ms: play, world, objects, drawing [8.856, 1.104, 5.921, 9.217]
+E3M7 foes asleep at first: worst place 2.42 video frames per game frame ('GUNNER', -2352, -5628) most items, polygon groups, vertices, commands [316, 113, 1713, 1251] ms: play, world, objects, drawing [4.952, 11.991, 3.828, 16.367]
+E3M7 nearest 60 awake: worst place 3.08 video frames per game frame ('COINS10', -3984, -4188) most items, polygon groups, vertices, commands [316, 113, 1713, 1251] ms: play, world, objects, drawing [17.07, 8.778, 8.022, 19.871]
+E3M8 foes asleep at first: worst place 2.00 video frames per game frame ('START', -4656, -108) most items, polygon groups, vertices, commands [180, 99, 938, 757] ms: play, world, objects, drawing [1.323, 5.186, 1.746, 13.285]
+E3M8 nearest 35 awake: worst place 2.00 video frames per game frame ('START', -4656, -108) most items, polygon groups, vertices, commands [180, 99, 938, 757] ms: play, world, objects, drawing [3.509, 6.127, 2.222, 12.348]
+E3M9 foes asleep at first: worst place 2.17 video frames per game frame ('FLAT_GOOMBA', -7542, 300) most items, polygon groups, vertices, commands [270, 121, 1365, 1100] ms: play, world, objects, drawing [4.221, 5.771, 7.026, 11.627]
+E3M9 nearest 60 awake: worst place 2.71 video frames per game frame ('FLAT_GOOMBA', -7542, 300) most items, polygon groups, vertices, commands [270, 121, 1365, 1100] ms: play, world, objects, drawing [19.659, 7.806, 8.641, 10.883]
+E4M1 foes asleep at first: worst place 2.00 video frames per game frame ('START', -5340, -3216) most items, polygon groups, vertices, commands [147, 82, 762, 637] ms: play, world, objects, drawing [3.083, 5.467, 3.423, 11.095]
+E4M1 nearest 60 awake: worst place 2.12 video frames per game frame ('IMP', 6996, -2424) most items, polygon groups, vertices, commands [147, 82, 762, 637] ms: play, world, objects, drawing [8.599, 8.375, 3.564, 12.525]
+E4M2 foes asleep at first: worst place 2.29 video frames per game frame ('ARMOR_BIT', 8508, -3216) most items, polygon groups, vertices, commands [233, 95, 1209, 1019] ms: play, world, objects, drawing [7.045, 10.256, 5.206, 16.343]
+E4M2 nearest 60 awake: worst place 3.08 video frames per game frame ('TROOPER', -7872, 4968) most items, polygon groups, vertices, commands [240, 94, 1238, 1029] ms: play, world, objects, drawing [18.403, 7.926, 9.596, 16.985]
+E4M3 foes asleep at first: worst place 2.25 video frames per game frame ('TROOPER', 96, 4128) most items, polygon groups, vertices, commands [141, 74, 725, 631] ms: play, world, objects, drawing [5.163, 3.532, 8.385, 14.688]
+E4M3 nearest 60 awake: worst place 2.92 video frames per game frame ('TROOPER', 96, 4128) most items, polygon groups, vertices, commands [137, 76, 741, 642] ms: play, world, objects, drawing [23.462, 4.239, 6.621, 10.354]
+E4M4 foes asleep at first: worst place 2.46 video frames per game frame ('CHARGER', -144, 4656) most items, polygon groups, vertices, commands [131, 81, 665, 628] ms: play, world, objects, drawing [6.34, 4.986, 6.263, 16.768]
+E4M4 nearest 60 awake: worst place 3.08 video frames per game frame ('CHARGER', -144, 4656) most items, polygon groups, vertices, commands [134, 81, 681, 641] ms: play, world, objects, drawing [18.848, 5.165, 4.578, 16.587]
+E4M5 foes asleep at first: worst place 2.12 video frames per game frame ('TROOPER', -96, 2952) most items, polygon groups, vertices, commands [156, 97, 752, 711] ms: play, world, objects, drawing [6.005, 5.777, 7.324, 13.476]
+E4M5 nearest 60 awake: worst place 3.04 video frames per game frame ('IMP', 576, 552) most items, polygon groups, vertices, commands [143, 89, 681, 629] ms: play, world, objects, drawing [23.701, 4.821, 7.645, 6.037]
+E4M6 foes asleep at first: worst place 2.21 video frames per game frame ('HEART_SMALL', 1392, 5880) most items, polygon groups, vertices, commands [148, 76, 737, 671] ms: play, world, objects, drawing [5.562, 4.931, 7.546, 16.71]
+E4M6 nearest 60 awake: worst place 2.92 video frames per game frame ('SOUL', -384, 3504) most items, polygon groups, vertices, commands [144, 70, 726, 637] ms: play, world, objects, drawing [12.307, 7.373, 5.134, 21.205]
+E4M7 foes asleep at first: worst place 2.62 video frames per game frame ('IMP', 7788, -13410) most items, polygon groups, vertices, commands [153, 122, 840, 720] ms: play, world, objects, drawing [9.413, 1.511, 7.161, 40.439]
+E4M7 nearest 60 awake: worst place 3.38 video frames per game frame ('IMP', 7788, -13410) most items, polygon groups, vertices, commands [148, 120, 815, 703] ms: play, world, objects, drawing [27.653, 1.469, 8.55, 40.517]
+E4M8 foes asleep at first: worst place 2.12 video frames per game frame ('GUNNER', 5184, 5796) most items, polygon groups, vertices, commands [158, 59, 777, 655] ms: play, world, objects, drawing [5.373, 3.575, 7.496, 13.252]
+E4M8 nearest 60 awake: worst place 2.62 video frames per game frame ('GUNNER', 5184, 5796) most items, polygon groups, vertices, commands [160, 58, 739, 638] ms: play, world, objects, drawing [15.544, 4.119, 4.387, 18.197]
+E4M9 foes asleep at first: worst place 2.29 video frames per game frame ('IMP', -2952, -6162) most items, polygon groups, vertices, commands [211, 80, 1048, 873] ms: play, world, objects, drawing [7.759, 8.4, 5.871, 14.259]
+E4M9 nearest 60 awake: worst place 3.21 video frames per game frame ('GUNNER', -5736, 366) most items, polygon groups, vertices, commands [219, 83, 1089, 910] ms: play, world, objects, drawing [24.691, 9.119, 6.012, 15.566]
+
+Robot on normal, from a saved state. This part was run on game build 97426949, which only lacks two texts for single episodes. Health and coins are written to memory all the time. "carried": put down further along its way where it was stuck, also by writing to memory:
+E1M1: finished, 372 game frames (12 s), 0 deaths, foes 4/29, items 3/49, secrets 0/4, health 199, coins 200, 0 times stuck, 14 s of work, 341 frames with god writes
+E1M2: finished, 2425 game frames (81 s), 0 deaths, foes 46/93, items 11/64, secrets 1/7, health 199, coins 200, 0 times stuck, 1 times carried, 135 s of work, 2394 frames with god writes
+E1M3: finished, 2481 game frames (83 s), 0 deaths, foes 48/97, items 13/91, secrets 0/8, health 199, coins 200, 0 times stuck, 83 s of work, 2450 frames with god writes
+E1M4: finished, 2178 game frames (73 s), 0 deaths, foes 59/124, items 22/88, secrets 0/2, health 199, coins 200, 0 times stuck, 94 s of work, 2147 frames with god writes
+E1M5: finished, 1460 game frames (49 s), 0 deaths, foes 58/119, items 0/87, secrets 0/2, health 199, coins 200, 0 times stuck, 81 s of work, 1429 frames with god writes
+E1M6: finished, 5360 game frames (179 s), 0 deaths, foes 140/194, items 13/60, secrets 0/4, health 199, coins 200, 0 times stuck, 0 times carried, 310 s of work, 5329 frames with god writes
+E1M7: finished, 6490 game frames (216 s), 0 deaths, foes 84/209, items 0/92, secrets 0/8, health 199, coins 200, 0 times stuck, 0 times carried, 892 s of work, 6459 frames with god writes
+E1M8: finished, 1600 game frames (53 s), 0 deaths, foes 3/3, items 1/4, secrets 0/1, health 199, coins 200, 0 times stuck, 0 times carried, 66 s of work, 1569 frames with god writes
+E1M9: finished, 2732 game frames (91 s), 0 deaths, foes 44/106, items 6/31, secrets 0/5, health 199, coins 200, 0 times stuck, 0 times carried, 150 s of work, 2701 frames with god writes
+E2M1: finished, 2085 game frames (70 s), 0 deaths, foes 30/54, items 8/88, secrets 1/5, health 199, coins 200, 0 times stuck, 0 times carried, 84 s of work, 2054 frames with god writes
+E2M2: finished, 1046 game frames (35 s), 0 deaths, foes 17/28, items 4/10, secrets 0/2, health 199, coins 200, 0 times stuck, 30 s of work, 1015 frames with god writes
+E2M3: finished, 2300 game frames (77 s), 0 deaths, foes 45/82, items 2/22, secrets 0/5, health 199, coins 200, 0 times stuck, 86 s of work, 2269 frames with god writes
+E2M4: finished, 3736 game frames (125 s), 0 deaths, foes 61/122, items 4/59, secrets 0/5, health 199, coins 200, 1 times stuck, 0 times carried, 353 s of work, 3705 frames with god writes
+E2M5: finished, 13723 game frames (457 s), 0 deaths, foes 90/142, items 0/26, secrets 4/6, health 199, coins 200, 0 times stuck, 1 times carried, 629 s of work, 13692 frames with god writes
+E2M6: finished, 3571 game frames (119 s), 0 deaths, foes 56/124, items 3/60, secrets 0/4, health 199, coins 200, 0 times stuck, 0 times carried, 399 s of work, 3540 frames with god writes
+E2M7: finished, 5567 game frames (186 s), 0 deaths, foes 91/192, items 2/48, secrets 0/4, health 199, coins 200, 1 times stuck, 0 times carried, 282 s of work, 5536 frames with god writes
+E2M8: finished, 1518 game frames (51 s), 0 deaths, foes 2/2, items 0/6, secrets 0/1, health 199, coins 200, 0 times stuck, 0 times carried, 42 s of work, 1487 frames with god writes
+E2M9: finished, 2671 game frames (89 s), 0 deaths, foes 40/151, items 2/63, secrets 0/5, health 199, coins 200, 0 times stuck, 0 times carried, 112 s of work, 2640 frames with god writes
+E3M1: finished, 642 game frames (21 s), 0 deaths, foes 1/25, items 0/8, secrets 0/1, health 199, coins 200, 0 times stuck, 25 s of work, 611 frames with god writes
+E3M2: finished, 4000 game frames (133 s), 0 deaths, foes 45/54, items 22/64, secrets 0/4, health 199, coins 200, 3 times stuck, 123 s of work, 3969 frames with god writes
+E3M4: finished, 2223 game frames (74 s), 0 deaths, foes 46/131, items 9/67, secrets 1/7, health 199, coins 199, 0 times stuck, 266 s of work, 2192 frames with god writes
+E3M5: finished, 4859 game frames (162 s), 0 deaths, foes 65/137, items 3/51, secrets 0/4, health 199, coins 200, 0 times stuck, 0 times carried, 306 s of work, 4828 frames with god writes
+E3M6: finished, 2954 game frames (98 s), 0 deaths, foes 31/75, items 0/6, secrets 0/3, health 199, coins 200, 0 times stuck, 0 times carried, 101 s of work, 2923 frames with god writes
+E3M8: finished, 1329 game frames (44 s), 0 deaths, foes 13/27, items 0/0, secrets 0/0, health 199, coins 200, 0 times stuck, 0 times carried, 35 s of work, 1298 frames with god writes
+E3M9: finished, 4110 game frames (137 s), 0 deaths, foes 66/154, items 2/76, secrets 0/0, health 199, coins 200, 0 times stuck, 0 times carried, 233 s of work, 4079 frames with god writes
+E4M1: finished, 2702 game frames (90 s), 0 deaths, foes 64/112, items 0/51, secrets 0/5, health 199, coins 200, 0 times stuck, 116 s of work, 2671 frames with god writes
+E4M2: finished, 5807 game frames (194 s), 0 deaths, foes 137/324, items 2/96, secrets 1/7, health 199, coins 200, 0 times stuck, 0 times carried, 383 s of work, 5776 frames with god writes
+E4M3: finished, 2896 game frames (97 s), 0 deaths, foes 82/203, items 3/64, secrets 0/11, health 199, coins 200, 0 times stuck, 170 s of work, 2865 frames with god writes
+E4M4: finished, 3549 game frames (118 s), 0 deaths, foes 112/166, items 7/89, secrets 2/7, health 199, coins 200, 0 times stuck, 0 times carried, 240 s of work, 3518 frames with god writes
+E4M5: finished, 5893 game frames (196 s), 0 deaths, foes 107/188, items 3/85, secrets 0/9, health 199, coins 200, 0 times stuck, 1 times carried, 239 s of work, 5862 frames with god writes
+E4M6: finished, 4217 game frames (141 s), 0 deaths, foes 125/247, items 10/111, secrets 1/10, health 199, coins 200, 0 times stuck, 1 times carried, 265 s of work, 4186 frames with god writes
+E4M7: finished, 12588 game frames (420 s), 0 deaths, foes 297/448, items 13/177, secrets 1/10, health 199, coins 200, 0 times stuck, 3 times carried, 1399 s of work, 12556 frames with god writes
+E4M8: finished, 4529 game frames (151 s), 0 deaths, foes 84/111, items 4/71, secrets 0/7, health 199, coins 200, 0 times stuck, 0 times carried, 234 s of work, 4498 frames with god writes
+E4M9: finished, 5566 game frames (186 s), 0 deaths, foes 175/359, items 12/170, secrets 2/9, health 199, coins 200, 0 times stuck, 1 times carried, 398 s of work, 5534 frames with god writes
+E2M5: this is the secret exit. The robot also reached the normal one, put down in the room before it with the red key.
+E3M3: not in one go. The lift with tag 24 was ridden by the robot's steering, from its upper end the robot reached the exit.
+E3M7: not in one go. Its steps were tried one by one, with the player put down before each. The pit after the yellow door can only be crossed with the jump button.

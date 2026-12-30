@@ -1,0 +1,9 @@
+{
+  "rom": "C:/path/to/Super Mario 64 (US).z64",
+  "wad": "C:/path/to/DOOM.WAD",
+  "freedoom": "C:/path/to/freedoom-0.13.0/freedoom1.wad",
+  "decomp": "C:/path/to/sm64",
+  "mips": "C:/path/to/mips64/bin",
+  "win": "../sm64-doom-win",
+  "enc": "../sm64-videocompiler/build/enc.exe"
+}

@@ -1,0 +1,67 @@
+DOOM.WAD: 12408292 bytes, 36 levels, 12370751 bytes in 2306 entries
+
+The whole file, KB                raw  packed (zlib, every entry by itself)
+  levels                            3538    1199
+  wall patches                      2641    1054
+  floors                             428     132
+  monsters, things, weapons         2169    1409
+  sounds                            1194     874
+  PC speaker sounds                    7       7
+  music                              833     265
+  demos                               34      10
+  menus, fonts, screens, tables     1237     549
+  all without PC sounds, demos     12040    5482   loading packed 11.6 min
+
+Needed in every level: 844 KB raw, 502 KB packed (weapons, player, shots, status bar, menu, common sounds)
+
+Per level, KB, on top of that. map = the level's own entries, live = what Doom's own structures for it take, estimated from the source
+level   things   map  walls floors monsters sounds music |   raw packed  load s |  live
+E1M1      115     56    373     96      243    153    17 |   938    436      55 |   122
+E1M2      241    112    579    120      249    153    36 |  1249    528      67 |   250
+E1M3      367    109    494    100      373    206    19 |  1301    618      79 |   266
+E1M4      240     85    498    116      366    206    18 |  1289    600      76 |   203
+E1M5      259     87    379    124      375    206    10 |  1181    563      72 |   208
+E1M6      448    148    396    120      379    206     9 |  1259    608      77 |   350
+E1M7      336    103    376     96      379    206     8 |  1169    572      73 |   251
+E1M8      113     56    152     92      441    186    58 |   984    526      67 |   109
+E1M9      222     73    156     68      371    206    21 |   896    485      62 |   174
+E2M1      118     44    282     84      539    242    25 |  1216    673      86 |   104
+E2M2      299    167    954    212      289    139    20 |  1782    765      97 |   367
+E2M3      221     88    805    168      708    266    28 |  2064   1051     134 |   207
+E2M4      243    118    796    176      725    266     7 |  2089   1050     133 |   265
+E2M5      317    142   1000    236      725    266     8 |  2376   1202     153 |   322
+E2M6      316    110    842    204      719    266    10 |  2151   1059     135 |   262
+E2M7      223    184    834    236      617    212     7 |  2089    961     122 |   389
+E2M8       55     28    238     28      484     58    45 |   882    491      62 |    58
+E2M9       41     18    209     60      304     86    16 |   694    395      50 |    39
+E3M1       84     25    332     64      368    158    16 |   963    505      64 |    59
+E3M2      196     56    267     72      492    187    17 |  1090    623      79 |   136
+E3M3      193    110    996    200      654    221    28 |  2208   1093     139 |   243
+E3M4      366    114    756    212      729    266    58 |  2134   1072     136 |   276
+E3M5      282    150    594    172      592    190     8 |  1706    859     109 |   328
+E3M6      324     95    910    152      756    266     9 |  2188   1150     146 |   218
+E3M7      145    102    345     76      611    211     7 |  1352    759      96 |   219
+E3M8       50     20    247     24      858    141    18 |  1308    853     108 |    40
+E3M9      189     59    362     80     1078    250    21 |  1850   1071     136 |   133
+E4M1      127     48    295     68      431    186    58 |  1086    591      75 |   113
+E4M2      218     78    334    112     1089    250    58 |  1921   1096     139 |   182
+E4M3      313    102    215     68      709    266    58 |  1418    808     103 |   236
+E4M4      121     71    278     84      431    188    58 |  1110    581      74 |   153
+E4M5      253    132    343     60      716    266    58 |  1575    871     111 |   283
+E4M6      285    154    222     68     1097    250    58 |  1849   1059     135 |   337
+E4M7      243    161    662    176     1172    295    58 |  2524   1328     169 |   342
+E4M8      301    149    286     84     1298    320    58 |  2195   1338     170 |   327
+E4M9      232    186    299     84      703    266    58 |  1595    842     107 |   388
+
+Most demanding level: E4M7. All its pictures and sounds unpacked, Doom's structures and the common part: 3548 KB
+Average loading time of a level, packed: 103 s, longest 170 s, the common part once 64 s
+Whole game packed in memory + most demanding level unpacked: 9030 KB
+
+One episode in memory: everything it needs unpacked, only the maps stay packed until their level starts. KB
+episode  packed  loads min | pictures, sounds, music  packed maps  largest live |  sum, of 6647 with 8 MB
+1          1641        3.5 |                    2745          285           350 |  3380  fits, 3267 left
+2          2807        5.9 |                    5014          309           389 |  5712  fits, 935 left
+3          3185        6.7 |                    5487          251           328 |  6066  fits, 581 left
+4          2829        6.0 |                    4417          354           388 |  5158  fits, 1489 left
+
+One level at a time, unpacked, in 2551 KB (4 MB console): 19 of 36 levels fit: E1M1 E1M2 E1M3 E1M4 E1M5 E1M6 E1M7 E1M8 E1M9 E2M1 E2M8 E2M9 E3M1 E3M2 E3M7 E3M8 E4M1 E4M3 E4M4

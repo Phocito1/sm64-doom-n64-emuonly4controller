@@ -1,0 +1,5 @@
+from power-on: our game runs at video frame 7380 (123.36 s), damaged reads 0
+ok    password 8L8GCLFY gives all ten weapons: (1, 1, 4, 150, 100, 0, 1023, 200)
+ok    the red shell flies: seen for 100 pictures, coins 150 -> 148
+ok    the gloves lift a foe and throw him: TROOPER lifted after 37 pictures, then state 9, health 79
+still running at video frame 8460, damaged reads 0

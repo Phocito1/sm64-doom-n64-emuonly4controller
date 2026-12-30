@@ -1,0 +1,57 @@
+input file dbf27a921671adc33702188a3bb7b2af495cb163, from a saved state before the loader
+ok    E1M2 door that has to be shot: ceiling and floor of sector 188: (-48.0, -48.0) -> (132.0, -48.0)
+ok    E1M2 door that has to be shot, with a red shell: ceiling and floor of sector 188: (-48.0, -48.0) -> (132.0, -48.0)
+ok    E3M7 narrow corner: 16 directions, the farthest walk was 1202 units
+ok    E4M7 a switch behind another line looks like one: line in front, has a switch's face, special of line 915 after B: [(898, True, 0), (914, True, 0)]
+ok    E2M8 the king falls to the end: dying from frame 4, exit at 94
+ok    a lost life gives back what he came with: level, coins, weapons (3, 170, 1023) -> (3, 170, 1023), lives 4 -> 3, health 100
+ok    a lost life and a new start from the pause give the kit: coins, weapons, lives: came with (7, 3, 4), after a lost life (150, 31, 3), started again (150, 31, 3)
+ok    no new start without a life: paused 1, lives 0, coins 9
+ok    E1M8 end room, standing: exit after 5.0 s, health 1
+ok    E1M8 end room, with much health and shield: exit after 5.0 s, health 99
+ok    E1M8 end room, hopping all the time: exit after 5.0 s, health 1
+ok    E1M8 end room, a foe next to him, 5 health left: exit after 0.0 s, health 1
+ok    hopping does not save him from slime: 10 seconds cost 30 health standing, 30 hopping
+ok    E1M3 out of the pit, sector 39: height -96 -> 288, now in sector 50
+ok    E1M3 out of the pit, sector 46: height -96 -> 288, now in sector 50
+ok    E4M7 out of the pit, sector 172: height 0 -> 384, now in sector 172
+ok    E4M7 out of the pit, sector 174: height 0 -> 192, now in sector 74
+ok    E4M9 no jump into the pool without a way out: height 0 -> 96
+ok    coins heal when the purse is full: a coin at 50 health: taken, health (True, 53); a pack of 60: (False, 50); a coin at 100 health: (False, 100)
+ok    back to the weapon that ran out: gatling with 4 coins: weapon 0, with 50 coins again: weapon 3
+ok    a look for another weapon with an empty purse forgets nothing: gatling empty: weapon 0, C-up, then 50 coins: weapon 3
+ok    no bomb goes off by itself: Bob-ombs with 4 coins: weapon 3; 60 coins, Z held: weapon 3, health 100; let go: weapon 4
+ok    the weapon comes back although its stand-in ran out too: triple cannon with 1 coin, Z held, then 50 coins: weapons [0, 2]; Bob-ombs with 4 coins, then 10, then 60: weapons [0, 3, 4]
+ok    bombs that came back want a press of their own: Z tapped for 2 s: weapon, next (3, 3); Z held from the change on: weapon, coins spent (4, 0); pressed again: 5 coins
+ok    no bomb goes off when Z is held into the next world: weapon 4 came back, Z held through the tally: in E1M4 with weapon 4, coins spent 0
+ok    the kit's best weapon is in his hand: came to E1M5 with weapon 0, after a lost life: weapon 3
+ok    the kit does not hide a better weapon that ran out: came to E1M5 with weapon 0, after a lost life: weapon 5
+ok    one red shell goes through a whole row: finished [True, True, True, True], coins 150 -> 146
+ok    a red shell makes neither coins nor health: 20 s of kicking: health 50 -> 50, coins 100 -> 48, at most 2 shells at once
+ok    a red shell comes back from a wall into his hands: 100 coins, kicked at a wall 60, 150, 250 and 350 away: [98, 98, 98, 98]
+ok    the gloves lift one and throw him at another: in his hands (True, True), then states 0 and 0
+ok    another weapon puts down whom he carries: held before True, after 0x0, state 4, health 100 -> 100
+ok    who is carried too long breaks free and bites: held before True, after 0x0, health 100 -> 88
+ok    the next level begins with empty hands: held before True, in E1M2 0x0, weapon 9
+ok    a lost life empties his hands: held before True, after 0x0, lives 4 -> 3
+ok    a Bob-omb can be thrown too: held True, then states 1 and 0, health 100
+ok    who is thrown can be seen all the way: lifted in sector 29, thrown in 28: drawn in 8 of 8 pictures
+ok    nobody pushes him over an edge, 15 units before it: height 312 -> 312
+ok    nobody pushes him over an edge, 40 units before it: height 312 -> 312
+ok    a tap on the weapon buttons does not set his time back: held before True, lifted again at once False
+ok    who holds Z lifts one small foe, and no Bob-omb: Bob-omb lifted: False, foe lifted 1 times in 7 s
+ok    both new weapons lie in all their places: 16 of 16 taken
+ok    a mushroom gives its life only once: lives: at first, after the mushroom, after dying, after the same mushroom, after dying: [4, 5, 4, 4, 3]
+ok    a coin goes down with the lift it lies on: floor 528 -> 96, coin at 96
+ok    a pause while walking chooses nothing: state, paused, lives lost after START and A with the stick held back and forward: [(1, 0, 0), (1, 0, 0)]
+ok    password 8GFDBMGS typed on the title: the tally shows 8GFDBMGS. Level, difficulty, lives, coins, health, shield, weapons, purse (14, 2, 4, 370, 60, 140, 863, 400) -> (14, 2, 4, 370, 60, 140, 863, 400)
+ok    a password from before still works: (14, 2, 4, 370, 60, 140) 0x1f -> (14, 2, 4, 370, 60, 140, 31, 400)
+ok    a password from before still works: (14, 2, 4, 370, 60, 140) 0xff -> (14, 2, 4, 370, 60, 140, 255, 400)
+ok    a wrong password is refused: one letter changed: state 0, still typing 8
+ok    the password gives no mushroom twice: lives: at first, after the mushroom, after the password, ..: [4, 5, 4, 5, 4, 5, 4]
+ok    a password without coins: the weapon comes with the coins: at first weapon 0, with 70 coins weapon 3
+ok    episode 1 ends with its own picture, then E2M1 begins anew: state 3, then E2M1 with 50 coins, weapons 3
+ok    a password of another episode says which: That world is in episode 3
+ok    a wrong password is refused there too: No, this is not a password
+ok    an episode without the next one ends, then the title: state 3, then state 0
+55 of 55 ok

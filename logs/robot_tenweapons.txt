@@ -1,0 +1,78 @@
+Robot plays before and after the two new weapons: input files 973442e5... and 2bed994b...
+Starts from a saved state before the loader. The level and one random number for each play are written to memory, the same for both builds, then controller input only. Normal, four lives, 300 s for a level.
+The robot takes the new weapons when it comes by but does not fight with them: this shows that the rest of the game did not become harder or easier, not how strong they are.
+
+E1M1 play 11  before: finished, 943 game frames (31 s), 0 deaths                 now: finished, 943 game frames (31 s), 0 deaths
+E1M1 play 12  before: finished, 1330 game frames (44 s), 0 deaths                now: finished, 1330 game frames (44 s), 0 deaths
+E1M2 play 11  before: finished, 1836 game frames (61 s), 0 deaths                now: finished, 1785 game frames (60 s), 0 deaths
+E1M2 play 12  before: finished, 1883 game frames (63 s), 0 deaths                now: finished, 1815 game frames (60 s), 0 deaths
+E1M3 play 11  before: finished, 3394 game frames (113 s), 0 deaths               now: finished, 3394 game frames (113 s), 0 deaths
+E1M3 play 12  before: finished, 3150 game frames (105 s), 0 deaths               now: finished, 3150 game frames (105 s), 0 deaths
+E1M4 play 11  before: finished, 2560 game frames (85 s), 0 deaths                now: finished, 2560 game frames (85 s), 0 deaths
+E1M4 play 12  before: finished, 2382 game frames (79 s), 0 deaths                now: finished, 2162 game frames (72 s), 0 deaths
+E1M5 play 11  before: finished, 5969 game frames (199 s), 0 deaths               now: finished, 5969 game frames (199 s), 0 deaths
+E1M5 play 12  before: finished, 5424 game frames (181 s), 0 deaths               now: finished, 5424 game frames (181 s), 0 deaths
+E1M6 play 11  before: finished, 6268 game frames (209 s), 0 deaths               now: finished, 6026 game frames (201 s), 0 deaths
+E1M6 play 12  before: out of time, 9001 game frames (300 s), 1 deaths            now: finished, 6395 game frames (213 s), 0 deaths
+E1M7 play 11  before: finished, 5800 game frames (193 s), 0 deaths               now: finished, 6526 game frames (218 s), 0 deaths
+E1M7 play 12  before: finished, 6476 game frames (216 s), 0 deaths               now: finished, 6328 game frames (211 s), 0 deaths
+E1M8 play 11  before: finished, 1940 game frames (65 s), 0 deaths                now: finished, 1940 game frames (65 s), 0 deaths
+E1M8 play 12  before: finished, 1997 game frames (67 s), 0 deaths                now: finished, 1997 game frames (67 s), 0 deaths
+E1M9 play 11  before: finished, 3616 game frames (121 s), 0 deaths               now: finished, 3616 game frames (121 s), 0 deaths
+E1M9 play 12  before: finished, 4292 game frames (143 s), 0 deaths               now: finished, 4292 game frames (143 s), 0 deaths
+E2M1 play 11  before: finished, 2983 game frames (99 s), 0 deaths                now: finished, 2983 game frames (99 s), 0 deaths
+E2M1 play 12  before: finished, 2969 game frames (99 s), 0 deaths                now: finished, 2969 game frames (99 s), 0 deaths
+E2M2 play 11  before: finished, 4115 game frames (137 s), 0 deaths               now: finished, 8550 game frames (285 s), 2 deaths
+E2M2 play 12  before: finished, 8275 game frames (276 s), 2 deaths               now: finished, 5544 game frames (185 s), 1 deaths
+E2M3 play 11  before: finished, 4276 game frames (143 s), 0 deaths               now: finished, 4276 game frames (143 s), 0 deaths
+E2M3 play 12  before: finished, 3556 game frames (119 s), 0 deaths               now: finished, 3556 game frames (119 s), 0 deaths
+E2M4 play 11  before: finished, 3486 game frames (116 s), 0 deaths               now: finished, 3092 game frames (103 s), 0 deaths
+E2M4 play 12  before: finished, 3593 game frames (120 s), 0 deaths               now: finished, 3038 game frames (101 s), 0 deaths
+E2M5 play 11  before: finished, 3562 game frames (119 s), 0 deaths               now: out of time, 9001 game frames (300 s), 0 deaths
+E2M5 play 12  before: finished, 3276 game frames (109 s), 0 deaths               now: finished, 4117 game frames (137 s), 0 deaths
+E2M6 play 11  before: finished, 5352 game frames (178 s), 0 deaths               now: finished, 5352 game frames (178 s), 0 deaths
+E2M6 play 12  before: finished, 5073 game frames (169 s), 0 deaths               now: finished, 5073 game frames (169 s), 0 deaths
+E2M7 play 11  before: out of time, 9001 game frames (300 s), 0 deaths            now: out of time, 9001 game frames (300 s), 0 deaths
+E2M7 play 12  before: out of time, 9001 game frames (300 s), 0 deaths            now: out of time, 9001 game frames (300 s), 0 deaths
+E2M8 play 11  before: finished, 1205 game frames (40 s), 0 deaths                now: finished, 1205 game frames (40 s), 0 deaths
+E2M8 play 12  before: finished, 1151 game frames (38 s), 0 deaths                now: finished, 1151 game frames (38 s), 0 deaths
+E2M9 play 11  before: finished, 2839 game frames (95 s), 0 deaths                now: finished, 2839 game frames (95 s), 0 deaths
+E2M9 play 12  before: finished, 2575 game frames (86 s), 0 deaths                now: finished, 2575 game frames (86 s), 0 deaths
+E3M1 play 11  before: finished, 1855 game frames (62 s), 0 deaths                now: finished, 1855 game frames (62 s), 0 deaths
+E3M1 play 12  before: finished, 1814 game frames (60 s), 0 deaths                now: finished, 1814 game frames (60 s), 0 deaths
+E3M2 play 11  before: finished, 3149 game frames (105 s), 0 deaths               now: finished, 3531 game frames (118 s), 0 deaths
+E3M2 play 12  before: finished, 2571 game frames (86 s), 0 deaths                now: finished, 2863 game frames (95 s), 0 deaths
+E3M3 play 11  before: finished, 2654 game frames (88 s), 0 deaths                now: finished, 2873 game frames (96 s), 0 deaths
+E3M3 play 12  before: finished, 2563 game frames (85 s), 0 deaths                now: finished, 2572 game frames (86 s), 0 deaths
+E3M4 play 11  before: finished, 5382 game frames (179 s), 0 deaths               now: finished, 5382 game frames (179 s), 0 deaths
+E3M4 play 12  before: finished, 5192 game frames (173 s), 0 deaths               now: finished, 5192 game frames (173 s), 0 deaths
+E3M5 play 11  before: finished, 3457 game frames (115 s), 0 deaths               now: finished, 3457 game frames (115 s), 0 deaths
+E3M5 play 12  before: finished, 3200 game frames (107 s), 0 deaths               now: finished, 3200 game frames (107 s), 0 deaths
+E3M6 play 11  before: finished, 5612 game frames (187 s), 0 deaths               now: finished, 5612 game frames (187 s), 0 deaths
+E3M6 play 12  before: finished, 6227 game frames (208 s), 0 deaths               now: finished, 6227 game frames (208 s), 0 deaths
+E3M7 play 11  before: out of time, 9001 game frames (300 s), 0 deaths            now: out of time, 9001 game frames (300 s), 0 deaths
+E3M7 play 12  before: out of time, 9001 game frames (300 s), 0 deaths            now: out of time, 9001 game frames (300 s), 0 deaths
+E3M8 play 11  before: died, 3824 game frames (127 s), 5 deaths                   now: died, 3824 game frames (127 s), 5 deaths
+E3M8 play 12  before: died, 3892 game frames (130 s), 5 deaths                   now: died, 3892 game frames (130 s), 5 deaths
+E3M9 play 11  before: out of time, 9001 game frames (300 s), 1 deaths            now: out of time, 9001 game frames (300 s), 1 deaths
+E3M9 play 12  before: out of time, 9001 game frames (300 s), 1 deaths            now: out of time, 9001 game frames (300 s), 1 deaths
+E4M1 play 11  before: finished, 3879 game frames (129 s), 0 deaths               now: finished, 4653 game frames (155 s), 0 deaths
+E4M1 play 12  before: finished, 3936 game frames (131 s), 0 deaths               now: finished, 3930 game frames (131 s), 0 deaths
+E4M2 play 11  before: finished, 3986 game frames (133 s), 0 deaths               now: finished, 3986 game frames (133 s), 0 deaths
+E4M2 play 12  before: finished, 4174 game frames (139 s), 0 deaths               now: finished, 4174 game frames (139 s), 0 deaths
+E4M3 play 11  before: out of time, 9001 game frames (300 s), 0 deaths            now: out of time, 9001 game frames (300 s), 4 deaths
+E4M3 play 12  before: died, 8355 game frames (278 s), 5 deaths                   now: out of time, 9001 game frames (300 s), 3 deaths
+E4M4 play 11  before: finished, 3196 game frames (107 s), 0 deaths               now: finished, 3196 game frames (107 s), 0 deaths
+E4M4 play 12  before: finished, 2981 game frames (99 s), 0 deaths                now: finished, 2981 game frames (99 s), 0 deaths
+E4M5 play 11  before: finished, 4939 game frames (165 s), 0 deaths               now: finished, 4939 game frames (165 s), 0 deaths
+E4M5 play 12  before: finished, 4248 game frames (142 s), 0 deaths               now: finished, 4248 game frames (142 s), 0 deaths
+E4M6 play 11  before: out of time, 9001 game frames (300 s), 2 deaths            now: out of time, 9001 game frames (300 s), 1 deaths
+E4M6 play 12  before: out of time, 9001 game frames (300 s), 4 deaths            now: out of time, 9001 game frames (300 s), 1 deaths
+E4M7 play 11  before: out of time, 9001 game frames (300 s), 2 deaths            now: out of time, 9001 game frames (300 s), 4 deaths
+E4M7 play 12  before: out of time, 9001 game frames (300 s), 4 deaths            now: out of time, 9001 game frames (300 s), 4 deaths
+E4M8 play 11  before: out of time, 9001 game frames (300 s), 1 deaths            now: out of time, 9001 game frames (300 s), 1 deaths
+E4M8 play 12  before: out of time, 9001 game frames (300 s), 2 deaths            now: out of time, 9001 game frames (300 s), 2 deaths
+E4M9 play 11  before: out of time, 9001 game frames (300 s), 0 deaths            now: out of time, 9001 game frames (300 s), 0 deaths
+E4M9 play 12  before: out of time, 9001 game frames (300 s), 0 deaths            now: out of time, 9001 game frames (300 s), 0 deaths
+
+finished 53 -> 53 of 72

@@ -1,0 +1,7 @@
+input file dbf27a921671adc33702188a3bb7b2af495cb163 3543 controller reads
+video frame 2000, read 810, 114 s
+video frame 4000, read 1810, 233 s
+video frame 6000, read 2788, 355 s
+our game runs at video frame 7380 (123.36 s after power-on), damaged reads 0, 422 s of work
+all worlds are there at video frame 9008 (150.57 s), game frame 801, damaged reads 0
+801 game frames later still running, video frame 9008, world E1M1, state 1

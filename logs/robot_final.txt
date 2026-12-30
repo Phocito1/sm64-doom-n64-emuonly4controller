@@ -1,0 +1,76 @@
+﻿== fin1
+E1M1: finished, 1395 game frames, 0 deaths so far, foes 6/6, items 21/52, secrets 1/3, health 105, coins 151, 1423 words
+E1M2: finished, 1574 game frames, 0 deaths so far, foes 21/41, items 13/106, secrets 1/6, health 105, coins 195, 3117 words
+E1M3: finished, 3205 game frames, 0 deaths so far, foes 42/74, items 32/175, secrets 1/7, health 103, coins 198, 6442 words
+E1M4: finished, 2577 game frames, 0 deaths so far, foes 34/54, items 26/89, secrets 0/3, health 115, coins 200, 9139 words
+E1M5: finished, 5937 game frames, 0 deaths so far, foes 89/91, items 31/93, secrets 5/9, health 137, coins 137, 15196 words
+E1M6: finished, 6501 game frames, 0 deaths so far, foes 93/118, items 52/214, secrets 1/4, health 100, coins 200, 21817 words
+E1M7: finished, 6473 game frames, 0 deaths so far, foes 80/84, items 68/146, secrets 0/4, health 110, coins 157, 28410 words
+E1M8: finished, 2489 game frames (83 s), 0 deaths, foes 27/27, items 4/36, secrets 1/1, health 12, coins 105, 0 times stuck, 54 s of work
+== fin2
+E2M1: finished, 2911 game frames, 0 deaths so far, foes 32/39, items 8/40, secrets 0/4, health 93, coins 194, 2979 words
+  [  92.8s] DIED at 348,-7191
+  [  63.2s] DIED at 178,-7149
+  [  78.4s] DIED at 423,-6901
+E2M2: finished, 10744 game frames, 3 deaths so far, foes 34/86, items 16/147, secrets 1/12, health 100, coins 190, 13843 words
+E2M3: finished, 3918 game frames, 3 deaths so far, foes 57/66, items 34/82, secrets 3/6, health 99, coins 183, 17881 words
+E2M4: finished, 4198 game frames, 3 deaths so far, foes 41/73, items 13/103, secrets 2/10, health 200, coins 109, 22199 words
+E2M5: finished, 3964 game frames, 3 deaths so far, foes 48/103, items 19/102, secrets 0/10, health 100, coins 200, 26283 words
+E2M6: finished, 5725 game frames, 3 deaths so far, foes 61/101, items 36/123, secrets 0/3, health 100, coins 186, 32128 words
+E2M7: finished, 9829 game frames, 3 deaths so far, foes 73/78, items 39/96, secrets 4/6, health 63, coins 179, 42077 words
+E2M8: finished, 1195 game frames (40 s), 3 deaths, foes 2/5, items 6/34, secrets 0/0, health 125, coins 66, 0 times stuck, 22 s of work
+== fin3
+E3M1: finished, 1927 game frames, 0 deaths so far, foes 16/16, items 8/23, secrets 0/1, health 100, coins 194, 2031 words
+E3M2: finished, 2953 game frames, 0 deaths so far, foes 40/65, items 16/73, secrets 0/3, health 104, coins 200, 5104 words
+E3M3: finished, 3603 game frames, 0 deaths so far, foes 34/51, items 12/78, secrets 2/6, health 100, coins 190, 8827 words
+E3M4: finished, 5130 game frames, 0 deaths so far, foes 70/100, items 42/149, secrets 0/4, health 100, coins 170, 14077 words
+E3M5: finished, 3507 game frames, 0 deaths so far, foes 30/74, items 15/120, secrets 2/10, health 200, coins 200, 17704 words
+  [ 237.8s] DIED at -3877,2289
+E3M6: finished, 13925 game frames, 1 deaths so far, foes 72/98, items 21/91, secrets 2/4, health 98, coins 93, 31749 words
+E3M7: finished, 7029 game frames, 1 deaths so far, foes 27/36, items 21/72, secrets 1/4, health 92, coins 200, 38898 words
+  [  17.6s] DIED at 2003,-3213
+  [  15.4s] DIED at 2697,-3556
+  [  29.9s] DIED at 424,-1210
+  [  16.1s] DIED at 2252,-3636
+E3M8: died, 2652 game frames (88 s), 5 deaths, foes 0/4, items 1/26, secrets 0/0, health 0, coins 108, 0 times stuck, 45 s of work
+== fin4
+E4M1: finished, 4213 game frames, 0 deaths so far, foes 43/54, items 25/37, secrets 0/2, health 100, coins 104, 4281 words
+  [ 132.3s] DIED at 116,1379
+  [  99.4s] DIED at -153,738
+  [ 119.0s] DIED at -126,1049
+E4M2: out of time, 14001 game frames (467 s), 3 deaths, foes 21/69, items 26/84, secrets 0/3, health 80, coins 188, 0 times stuck, 765 s of work
+== easy4
+E4M1: finished, 3311 game frames, 0 deaths so far, foes 26/33, items 24/37, secrets 1/2, health 100, coins 198, 3387 words
+E4M2: finished, 6303 game frames, 0 deaths so far, foes 15/33, items 35/86, secrets 1/3, health 100, coins 200, 9810 words
+E4M3: no way, 3124 game frames (104 s), 0 deaths, foes 46/79, items 10/118, secrets 1/22, health 96, coins 195, 0 times stuck, 56 s of work
+== easy4b
+E4M3: finished, 6252 game frames, 0 deaths so far, foes 72/79, items 25/118, secrets 1/22, health 100, coins 200, 16182 words
+E4M4: finished, 2429 game frames, 0 deaths so far, foes 18/27, items 21/42, secrets 0/2, health 100, coins 122, 18731 words
+E4M5: finished, 3378 game frames, 0 deaths so far, foes 38/54, items 27/87, secrets 1/2, health 174, coins 187, 22229 words
+  [ 172.9s] DIED at 1963,-438
+E4M6: finished, 10450 game frames, 1 deaths so far, foes 41/51, items 32/97, secrets 1/3, health 100, coins 199, 32799 words
+E4M7: finished, 5213 game frames, 1 deaths so far, foes 55/87, items 15/63, secrets 0/4, health 98, coins 168, 38132 words
+  [ 136.7s] DIED at -2811,5660
+  [ 126.5s] DIED at -2493,5344
+  [ 155.0s] DIED at -2616,5115
+E4M8: out of time, 14001 game frames (467 s), 4 deaths, foes 17/53, items 10/86, secrets 0/1, health 92, coins 186, 2 times stuck, 220 s of work
+== sec1
+  [  42.8s] DIED at -3508,2729
+  [  47.1s] DIED at -3442,2225
+  [  57.0s] DIED at -4527,2549
+  [  13.5s] DIED at -1888,-886
+  [  83.0s] DIED at 1586,-3688
+E1M9: died, 7684 game frames (256 s), 5 deaths, foes 32/72, items 7/79, secrets 0/2, health 0, coins 121, 0 times stuck, 119 s of work
+== sec2
+  [   5.6s] DIED at -2351,599
+  [   7.0s] DIED at -2855,399
+  [   9.1s] DIED at -2411,304
+  [   9.3s] DIED at -1652,-923
+  [   5.5s] DIED at -2575,724
+E2M9: died, 1472 game frames (49 s), 5 deaths, foes 0/14, items 0/22, secrets 0/1, health 0, coins 30, 0 times stuck, 16 s of work
+== sec3
+  [ 180.2s] DIED at 2885,-1865
+  [ 168.2s] DIED at 2723,-1970
+E3M9: out of time, 14001 game frames (467 s), 2 deaths, foes 28/78, items 18/65, secrets 0/1, health 96, coins 132, 2 times stuck, 263 s of work
+== sec4
+E4M9: finished, 12721 game frames (424 s), 0 deaths, foes 57/57, items 29/66, secrets 1/2, health 104, coins 198, 2 times stuck, 225 s of work
