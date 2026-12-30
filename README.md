@@ -1,4 +1,8 @@
-# Coin Operated for the N64
+# Coin Operated for the N64 (emulator only, 4 controllers)
+
+> **Emulator only.** It runs in the changed ares v148 that is in the download. No other emulator is known to run it, and it has never run on a real Nintendo 64.
+>
+> **It needs all four controllers.** The input files play the start on four controllers at once and send the game through the controller ports. The emulator does that part by itself. You play with controller 1.
 
 A first-person shooter that runs inside **Super Mario 64**, on an unmodified US game. Nothing is patched: the whole game comes in through the controller ports, with a bug that lets controller input run as a program.
 
@@ -7,8 +11,6 @@ It uses Mario 64's own engine, models, tiles, animations, sound effects and inst
 **All you need is your own copy of Super Mario 64, the US version, as a ROM file.** It is not included, here or in the download.
 
 > This repository has the game itself: the code that runs on the N64, and the controller input files that bring it in. **If you just want to play on Windows, take [sm64-doom-win](https://github.com/Phocito1/sm64-doom-win).**
->
-> It has never run on a real Nintendo 64. The only emulator that is known to run it is the changed ares v148 of sm64-doom-win, which is also in the download here.
 
 ## The input files
 `Coin-Operated-1.1-n64.zip` in the releases has the finished input files, one for each episode, in two forms. Both begin at power-on and contain nothing but controller port traffic:

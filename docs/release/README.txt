@@ -1,8 +1,12 @@
 COIN OPERATED 1.1, the controller input files, with an emulator for the command line
 
-This is the game as it goes into the console. To just play it on Windows, sm64-doom-win has a program
-with a menu. You need Super Mario 64, US version, as
-an unmodified .z64 (SHA-1 9bef1128717f958171a4afac3ed78ee2bb4e86ce). It is not included.
+EMULATOR ONLY: it runs in the changed ares v148 in this folder. No other emulator is known to run it,
+and it has never run on a real Nintendo 64.
+FOUR CONTROLLERS: the input files use all four controller ports. The emulator does that part by
+itself, you play with controller 1.
+
+To just play it on Windows, sm64-doom-win has a program with a menu. You need Super Mario 64, US
+version, as an unmodified .z64 (SHA-1 9bef1128717f958171a4afac3ed78ee2bb4e86ce). It is not included.
 
   play.exe          the changed ares v148 with a window. play.exe --help lists the options
   n64.dll           the emulator itself
